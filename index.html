@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SNS 트렌드 트래커 · 2026년 12월 31일 03:24</title>
+<title>SNS 트렌드 트래커 · 2027년 01월 01일 03:30</title>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -52,7 +52,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Noto Sans KR',sans-serif;back
   <div class="badges">
     <span class="badge badge-auto">🤖 키워드 자동 발굴</span>
     <span class="badge badge-naver">네이버 쇼핑인사이트</span>
-    <span class="date">업데이트 2026년 12월 31일 03:24</span>
+    <span class="date">업데이트 2027년 01월 01일 03:30</span>
   </div>
 </div>
 <div class="tab-bar">
@@ -75,11 +75,101 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Noto Sans KR',sans-serif;back
     </div>
     <div id="cat-d">
       <div class="sec-label">디저트/식품 인기 키워드 (자동 발굴)</div>
-      <div class="kw-grid"><div class='empty'>데이터 없음</div></div>
+      <div class="kw-grid">
+      <div class="kw-card" onclick="goToBlog('마카롱')">
+        <div class="kw-rank">1위</div>
+        <div class="kw-name">마카롱</div>
+        <div class="kw-bar-bg"><div class="kw-bar" style="width:47%;background:#e74c3c"></div></div>
+        <div class="kw-meta">
+          <span class="kw-val">지수 47.7</span>
+          <span style="font-size:12px;color:#7f8c8d;">-37.7</span>
+        </div>
+      </div>
+      <div class="kw-card" onclick="goToBlog('바스크치즈케이크')">
+        <div class="kw-rank">2위</div>
+        <div class="kw-name">바스크치즈케이크</div>
+        <div class="kw-bar-bg"><div class="kw-bar" style="width:43%;background:#e67e22"></div></div>
+        <div class="kw-meta">
+          <span class="kw-val">지수 43.6</span>
+          <span style="font-size:12px;color:#7f8c8d;">-56.4</span>
+        </div>
+      </div>
+      <div class="kw-card" onclick="goToBlog('두바이초콜릿')">
+        <div class="kw-rank">3위</div>
+        <div class="kw-name">두바이초콜릿</div>
+        <div class="kw-bar-bg"><div class="kw-bar" style="width:12%;background:#2980b9"></div></div>
+        <div class="kw-meta">
+          <span class="kw-val">지수 12.6</span>
+          <span style="font-size:12px;color:#7f8c8d;">-13.4</span>
+        </div>
+      </div>
+      <div class="kw-card" onclick="goToBlog('생크림빵')">
+        <div class="kw-rank">4위</div>
+        <div class="kw-name">생크림빵</div>
+        <div class="kw-bar-bg"><div class="kw-bar" style="width:1%;background:#8e44ad"></div></div>
+        <div class="kw-meta">
+          <span class="kw-val">지수 1.3</span>
+          <span style="font-size:12px;color:#7f8c8d;">-1.1</span>
+        </div>
+      </div>
+      <div class="kw-card" onclick="goToBlog('크루아상타르트')">
+        <div class="kw-rank">5위</div>
+        <div class="kw-name">크루아상타르트</div>
+        <div class="kw-bar-bg"><div class="kw-bar" style="width:0%;background:#27ae60"></div></div>
+        <div class="kw-meta">
+          <span class="kw-val">지수 0.0</span>
+          <span style="font-size:12px;color:#c0392b;">+0.0</span>
+        </div>
+      </div></div>
     </div>
     <div id="cat-f" style="display:none">
       <div class="sec-label">패션의류 인기 키워드 (자동 발굴)</div>
-      <div class="kw-grid"><div class='empty'>데이터 없음</div></div>
+      <div class="kw-grid">
+      <div class="kw-card" onclick="goToBlog('고프코어')">
+        <div class="kw-rank">1위</div>
+        <div class="kw-name">고프코어</div>
+        <div class="kw-bar-bg"><div class="kw-bar" style="width:46%;background:#e74c3c"></div></div>
+        <div class="kw-meta">
+          <span class="kw-val">지수 46.2</span>
+          <span style="font-size:12px;color:#7f8c8d;">-33.0</span>
+        </div>
+      </div>
+      <div class="kw-card" onclick="goToBlog('미니멀룩')">
+        <div class="kw-rank">2위</div>
+        <div class="kw-name">미니멀룩</div>
+        <div class="kw-bar-bg"><div class="kw-bar" style="width:5%;background:#e67e22"></div></div>
+        <div class="kw-meta">
+          <span class="kw-val">지수 6.0</span>
+          <span style="font-size:12px;color:#7f8c8d;">-7.6</span>
+        </div>
+      </div>
+      <div class="kw-card" onclick="goToBlog('세미포멀')">
+        <div class="kw-rank">3위</div>
+        <div class="kw-name">세미포멀</div>
+        <div class="kw-bar-bg"><div class="kw-bar" style="width:5%;background:#2980b9"></div></div>
+        <div class="kw-meta">
+          <span class="kw-val">지수 5.8</span>
+          <span style="font-size:12px;color:#7f8c8d;">-3.6</span>
+        </div>
+      </div>
+      <div class="kw-card" onclick="goToBlog('Y2K패션')">
+        <div class="kw-rank">4위</div>
+        <div class="kw-name">Y2K패션</div>
+        <div class="kw-bar-bg"><div class="kw-bar" style="width:3%;background:#8e44ad"></div></div>
+        <div class="kw-meta">
+          <span class="kw-val">지수 3.8</span>
+          <span style="font-size:12px;color:#7f8c8d;">-1.9</span>
+        </div>
+      </div>
+      <div class="kw-card" onclick="goToBlog('테니스코어')">
+        <div class="kw-rank">5위</div>
+        <div class="kw-name">테니스코어</div>
+        <div class="kw-bar-bg"><div class="kw-bar" style="width:0%;background:#27ae60"></div></div>
+        <div class="kw-meta">
+          <span class="kw-val">지수 0.0</span>
+          <span style="font-size:12px;color:#c0392b;">+0.0</span>
+        </div>
+      </div></div>
     </div>
   </div>
 
@@ -100,241 +190,241 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Noto Sans KR',sans-serif;back
     <div class="sec-label">키워드별 최신 블로그 포스팅</div>
     <div class="cat-tabs"><div class="cat-tab active" onclick="switchBlog('두바이초콜릿',this)">두바이초콜릿</div><div class="cat-tab " onclick="switchBlog('크루아상타르트',this)">크루아상타르트</div><div class="cat-tab " onclick="switchBlog('바스크치즈케이크',this)">바스크치즈케이크</div><div class="cat-tab " onclick="switchBlog('테니스코어',this)">테니스코어</div><div class="cat-tab " onclick="switchBlog('미니멀룩',this)">미니멀룩</div><div class="cat-tab " onclick="switchBlog('현대백화점팝업',this)">현대백화점팝업</div><div class="cat-tab " onclick="switchBlog('신세계백화점팝업',this)">신세계백화점팝업</div></div>
     <div class="blog-sec" id="blog-두바이초콜릿" >
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/dhwngml83/224537910217','_blank')">
-        <div class="blog-ttl">잠실 롯데월드타워 한정선 &amp; 고디바 모찌 후기 | 웨이팅·가격·캐치....</div>
-        <div class="blog-desc">6개 두바이st 찹쌀떡 6,500원 × 3개 블루베리 요거트 찹쌀떡 6,000원 × 1개 샤인머스캣 요거트 찹쌀떡 6... 더블 초콜릿 젤라또 딸기 9,000원 …</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/cywhello/224539192490','_blank')">
+        <div class="blog-ttl">나의 첫 미국 서부 여행기 2탄 - 샌프란시스코 1박 2일 완전 정복 (피....</div>
+        <div class="blog-desc">찰리와 초콜릿 공장 속으로 들어가는 기분이었어요  기라델리의 신상, 두바이 초콜렛을 사봤답니다  가격: $13.95 잠깐 쉴 겸 핫초코도 한 잔 시켰어요 정말 진…</div>
+        <div class="blog-date">2027.01.01</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/flamejiny/224537902730','_blank')">
-        <div class="blog-ttl">여의도역 카페 루아베이커리 커피 브런치 추천</div>
-        <div class="blog-desc">달달하고 고소함까지 다 잡은 빵이라 두바이 초콜릿을 좋아하는 사람이라면 눈여겨볼만한 메뉴이다. 달달하고 따뜻한 라떼는 마시니 기분이 좋아졌다. 핑크빛 그라데이션이…</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/qkrthdms98/224539189133','_blank')">
+        <div class="blog-ttl">️2026년 돌아보기️</div>
+        <div class="blog-desc">a 왕자님)이 있는데요 무려 두바이 초콜릿을 구해다 주심 진짜 너무 맛있어서 한 조각 한 조각 아껴먹던 기억이 어버이날 기념 대전 가기 전 서울역 근처에서 공부하…</div>
+        <div class="blog-date">2027.01.01</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/sara2744/224537902256','_blank')">
-        <div class="blog-ttl">2026 연말정산✨ | 스페인&amp;포르투갈 여행, 홍콩여행, 교생실습, 대전....</div>
-        <div class="blog-desc">이제 두바이 구하기가 좀 쉬워져서 2월에 짱마니 먹음ㅋㅋㅋ 리뷰영상까지 찍음 그리구 발렌타인데이!! 하 갑자기 남친한테 직접 초콜릿 만들어주고싶단 생각이 들어서 …</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/nomadist_3/224539186081','_blank')">
+        <div class="blog-ttl">더현대 서울 아바 머랭롤 팝업 1월 4일 오픈, 통딸기 가격 14500원</div>
+        <div class="blog-desc">초콜릿과 제철 딸기를 함께 구성한 상품입니다. 피스타치오 두바이 케이크도 판매 예정 현대백화점 공식 보도자료에서는 두 가지 대표 상품과 가격을 공개했습니다. 대표…</div>
+        <div class="blog-date">2027.01.01</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/yhjournal/224537900328','_blank')">
-        <div class="blog-ttl">하노이 미딩 카페 추천｜PARIN 파린 두바이 초콜릿 소금빵과 코코넛 ....</div>
-        <div class="blog-desc">매장 안에는 다양한 종류의 빵과 디저트가 진열되어 있었고, 특히 두바이 초콜릿 시리즈와 여러 종류의 소금빵이 눈에 띄었습니다. 이번에는 두바이 초콜릿 소금빵과 코…</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/yong4402/224539181555','_blank')">
+        <div class="blog-ttl">내돈내산 합정역 카페 메틀, 두바이 쫀득 빼빼로 먹어봤는데요?!</div>
+        <div class="blog-desc">게다가 한때 큰 인기였던 (하지만 전 지금듀 좋아하는) 두바이 디저트까지 판매한다고 하니 안 가볼 수... 피스타치오 특유의 고소한 풍미에 은은한 초콜릿의 달콤함…</div>
+        <div class="blog-date">2027.01.01</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/charpss2/224537891457','_blank')">
-        <div class="blog-ttl">잠실 고디바 모찌 롯데월드몰 캐치테이블 예약 꿀팁 가격 메뉴 추천</div>
-        <div class="blog-desc">8,500 두바이st 다크 초콜릿 딸기 모찌 8,500 화이트 초콜릿 귤 모찌 8,500 ———————————————— 34,000원 '고디바' 주문서 메뉴 후기…</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/bana414/224539179705','_blank')">
+        <div class="blog-ttl">GS25 빅스노우초코 | 아이브 리즈 픽, 우유크림 가득한 아이스 디저트....</div>
+        <div class="blog-desc">67%, 초콜릿 19.65%, 밀크초콜릿 13.10%, 코코아분말 0.48%가 함유되어 있어요. 총 내용량 50g 기준으로... 두쫀쿠가 생각나는 비주얼 포장을 …</div>
+        <div class="blog-date">2027.01.01</div>
       </div></div><div class="blog-sec" id="blog-크루아상타르트" style="display:none">
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/irisnote/224537919293','_blank')">
-        <div class="blog-ttl">[전북/정읍] 온기브레드 사워도우, 에그타르트 맛집, 운영시간, 휴무....</div>
-        <div class="blog-desc">보니밤 타르트 외엔 유기농 밀가루를 쓴다고 해요. 어떤 재료를 쓰는지 한눈에 볼수 있어 편리했어요. 오후에 갔더니 당근 라페 샌드위치 하나만 남아있네요. 사워도우…</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/mavert365/224539214648','_blank')">
+        <div class="blog-ttl">[경기/의정부] LAKE OF SWAN:레이크 오브 스완 | 민락동 빵 맛집 내돈내....</div>
+        <div class="blog-desc">0 아몬드 크루아상 5.5 애플시나몬 파이 5.5 삼각 허니빵4.5 바닐라빈 까눌레 3.6 스콘 3.6 스완 에그타르트 4.5 에그타르트 4.2 생딸기 에그타르트…</div>
+        <div class="blog-date">2027.01.01</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/kkangpaetokkieeee/224537916811','_blank')">
-        <div class="blog-ttl">회전율 대박, 양재 코스트코, 가면 꼭 사야 하는 것 총정리 실패 없....</div>
-        <div class="blog-desc">디너롤 / 크루아상 / 베이글 개당 단가가 매우 낮고 퀄리티가 꾸준함 당장 먹을 양만 남기고 낱개(또는 반으로 갈라) 밀봉 냉동 베이커리·디저트 에그타르트 / 슈…</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/cheak_cheak_/224539204471','_blank')">
+        <div class="blog-ttl">평택 베이커리 카페  눈 오는 연말에 먹은 크루아상, 주차는 솔직히 ....</div>
+        <div class="blog-desc">소금빵은 토끼들이 지키는 중  스콘이랑 타르트도 있고요. 크루아상 옆 안내문도 읽어보세요. &quot;벌써 15년이 되었네요.&quot; 프랑스 버터와 밀가루만 …</div>
+        <div class="blog-date">2027.01.01</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/baepearl_/224537909580','_blank')">
-        <div class="blog-ttl">26년 12월 보고 또 봤던 인생 영화처럼</div>
-        <div class="blog-desc">♥(⸝⸝⸝ᵒ̴̶̷̥́ ᵕ ก̀⸝⸝⸝)ෆ 웅냥냠 넘 맛있었어요 치즈 추가해 준 깅슈 칭찬 오백 번 적립이야  근처 카페 왔는데 분위기 넘 조와요 ~~ 슈가 엄빠랑 …</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/zi_xx0/224539202223','_blank')">
+        <div class="blog-ttl">아산 인주카페 한옥점｜고즈넉한 분위기의 대형 한옥카페, 블루리....</div>
+        <div class="blog-desc">티그레, 타르트 아나나스 코코, 바스크 치즈 케이크, 말차가토 쇼콜라 케이크 도시락 케이크(크리스마스... 과일크루아상 7,200원 땅콩크림빵 7,000원 크림치…</div>
+        <div class="blog-date">2027.01.01</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/flamejiny/224537902730','_blank')">
-        <div class="blog-ttl">여의도역 카페 루아베이커리 커피 브런치 추천</div>
-        <div class="blog-desc">에그타르트 : 4,500원 루아베이커리 가격 / 종류 기본에 충실한 크루아상, 소금빵 뿐 아니라 마들렌, 피낭시에 등 다양한 구움과자도 만날 수 있었다. 페이스트…</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/woo_ram_/224539185565','_blank')">
+        <div class="blog-ttl">제과기능사 타르트 만들기｜아몬드타르트 레시피 소개</div>
+        <div class="blog-desc">아몬드크림은 타르트뿐만 아니라 크루아상, 데니쉬, 구움과자 등에도 활용할 수 있기 때문에 꼭 알아두면 좋은 기본 크림입니다. --- 타르트지 밀어 펴기 및 성형하…</div>
+        <div class="blog-date">2027.01.01</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/kinder0909/224518836676','_blank')">
-        <div class="blog-ttl">노원베이킹클래스 새해 첫 수업 고르는 분께 추천해요, 비기닝에서 ....</div>
-        <div class="blog-desc">새해 아침 창가 테이블의 플래너와 크루아상, 커피 이런 분께 추천해요 새해 첫 수업을 무엇으로... 마카롱타르트와 케이크마스터처럼 메뉴를 정해 깊게 배우는 과정,…</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/torimozziwhere/224539184357','_blank')">
+        <div class="blog-ttl">가평 카페 더강 애견동반 북한강 뷰에 겨울 빙벽과 불멍까지 즐기는....</div>
+        <div class="blog-desc">소금빵부터 크루아상, 에그타르트까지 생각보다 빵 종류도 많고 비주얼도 너무 예뻤어요. 특히 생크림에 오레오와 로투스가 올라간 크루아상이 눈에 쏙 들어오더라구요. …</div>
+        <div class="blog-date">2027.01.01</div>
       </div></div><div class="blog-sec" id="blog-바스크치즈케이크" style="display:none">
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/food_baek/224537918332','_blank')">
-        <div class="blog-ttl">울산 삼산동 카페 로키데이즈커피, 모래커피 있는 곳에서 카이막 먹....</div>
-        <div class="blog-desc">디저트는 카이막, 잠봉뵈르, 트리플 타코 토르타, 우베 바스크 치즈케이크, 망고·샤인머스켓 컵 케이크까지 다양해서 다음엔 다른 디저트도 먹어 보고 싶었어요. 저희…</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/iloh90/224539215722','_blank')">
+        <div class="blog-ttl">문래 카페 로우더(lowther) 솔직 후기, 평일에도 웨이팅 있는 곳</div>
+        <div class="blog-desc">디저트 아몬드 초코 휘낭시에, 무화과 크림치즈 휘낭시에 말돈소금 휘낭시에 이렇게 세 종류의 휘낭시에가 있었네요. 케이크는 바스크 치즈케이크, 인절미 쑥 가또, 딸…</div>
+        <div class="blog-date">2027.01.01</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/dy6934/224537917303','_blank')">
-        <div class="blog-ttl">보내줄 때 가라 2026</div>
-        <div class="blog-desc">쌓인 치즈가 날 반겨 출근할 이유 하나 더 생겼다ㅏ 차백도 드디어 선릉 입성⭐️ 한티에서 맨날 두 개씩 배달 시켜 먹었는데 쏘럭키 바스크치즈케이크도 만들었서요. …</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/clsrn2580/224537606657','_blank')">
+        <div class="blog-ttl">딸기 뷔페 가격이 부담스럽다면? 서울 딸기 케이크 맛집 5곳</div>
+        <div class="blog-desc">위치 : 서울 성동구 연무장길 81 1층 107호 추천 메뉴 : 딸기 생크림 케이크, 딸기 바스크 치즈케이크 가격 : 시즌별 메뉴 및 매장 확인 4. 연남동 스트…</div>
+        <div class="blog-date">2027.01.01</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/zxdty/224537916246','_blank')">
-        <div class="blog-ttl">[상월곡/월곡] 머랭롤 디저트 맛집 '화목커피하우스' 내돈내산 후기 ....</div>
-        <div class="blog-desc">호지 바스크치즈케이크 ₩5,500 요새 핫한 머랭롤도 팔고 있어용!! 안에 딸기가 콕콕 박혀 있는 비주얼,,, 다음엔 요것도 꼭 먹어보고 싶숨당 바노피 (₩6,5…</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/ittke/224539211210','_blank')">
+        <div class="blog-ttl">십이월</div>
+        <div class="blog-desc">열심히 찍어두고 우리케이크 안 드셔보신 골목 이웃분들께 간식배달을 갔습니다 ~ 헤헤 내년... 바스크치즈케이크 오랜만에 먹으니까 짱 맛있다. 입맛이 당겨버려. ㅇ…</div>
+        <div class="blog-date">2027.01.01</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/dorosiyj/224537914944','_blank')">
-        <div class="blog-ttl">[청주/남이면] 청주 대형카페 트리브링 | 아이랑 가기 좋은 식물원 ....</div>
-        <div class="blog-desc">청주 트리브링 주문한 베이글 케이크 소금빵 대파크림치즈 베이글 6,200원 청주 트리브링 대파크림치즈... 트리브링 바스크치즈케이크 트리보틀 딸기케이크 트리 모양…</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/jiyg1213/224539209626','_blank')">
+        <div class="blog-ttl">서천동카페 타임리스커피｜취향에 맞춰 고른 핸드드립</div>
+        <div class="blog-desc">사브레 쿠키부터 아몬드 쿠키, 바스크 치즈 케이크, 고구마 타르트까지 종류도 다양했어요. 그중 제가 먹은 건 자몽 콩포트와 피스타치오 몽떼크림을 올린 휘낭시에 케…</div>
+        <div class="blog-date">2027.01.01</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/foreverwon517/224537912379','_blank')">
-        <div class="blog-ttl">잠실 송리단길 | 낮엔 카페 밤엔 바! 연말 분위기 제대로 났던 '까사....</div>
-        <div class="blog-desc">스트로베리 바스크 치즈 케이크 15.000원 ✔️ 아이스 보성 말차 라떼 6.500원 ✔️ 부사노 얼그레이 10.000원 ✔️ 레드 샹그리아 11.000원 ✔️ …</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/sudamlog/224539206211','_blank')">
+        <div class="blog-ttl">용산역 카페 디저트 맛집 하이브 플레이그라운드 후기｜화이트베리....</div>
+        <div class="blog-desc">쇼케이스에는 바스크 치즈케이크, 딸기 우유 롤케이크, 말차 크리스마스 롤케이크, 화이트 캔들... 포크로 한 입 떠서 먹으면 진한 치즈의 고소함을 상큼달콤한 베리…</div>
+        <div class="blog-date">2027.01.01</div>
       </div></div><div class="blog-sec" id="blog-테니스코어" style="display:none">
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/ssj2347/224537917147','_blank')">
-        <div class="blog-ttl">새로운 도전! 피클볼 이야기</div>
-        <div class="blog-desc">몸의 균형을 잡고 유연성과 코어 근력을 기르는 재미가 있었고, 이후에는 슬로우조깅과 헬스를 하면서... 피클볼(Pickleball)은 테니스, 배드민턴, 탁구의 …</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/wkdrn96/224539101562','_blank')">
+        <div class="blog-ttl">2027년 새해, 나이는 한 살 더 먹고 몸은 열 살 더 젊어지는 한 해!</div>
+        <div class="blog-desc">해피핑퐁 코어핏 100 안녕하세요. 해피핑퐁입니다. 2027년 새해가... 이것이 제가 추구하는 해피핑퐁 코어핏 100의 핵심 철학입니다. 3.... 이 경험 역…</div>
+        <div class="blog-date">2027.01.01</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/y_hs97/224537883380','_blank')">
-        <div class="blog-ttl">Good Bye, 2026</div>
-        <div class="blog-desc">여전히 주유소 풍선이지만, 그래도 흥 많은 저에겐 딱인 것 같습니다 ㅋ ㅋ ㅋ 내년엔 배드민턴이나 테니스 같은 운동도 해보고 싶어욘 &gt;ㅇ&lt; 올해의 축하…</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/sanbird0/224538968254','_blank')">
+        <div class="blog-ttl">CES 2027 일정 | 1월 6일 삼성·LG 신제품 총정리</div>
+        <div class="blog-desc">TV는 2027년형 AI TV의 'AI 스포츠 모드'를 축구 위주에서 야구·농구·골프·테니스 등 8개 종목으로... 인텔은 코어 울트라 시리즈 4(노바 레이크)의…</div>
+        <div class="blog-date">2027.01.01</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/jeep_guard/224537874234','_blank')">
-        <div class="blog-ttl">[김비서 매거진] 러닝 초보, 러닝 벨트 고르는 법 — 휴대폰 흔들림 ....</div>
-        <div class="blog-desc">■ 허리와 코어 보강운동 6가지 플랭크 — 팔꿈치를 대고 몸을 일자로 30초 버티기. 코어가 단단하면... 마사지볼·테니스공 미니·무선 마사지건 스트레칭 밴드·루…</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/emiuupo499/224539055926','_blank')">
+        <div class="blog-ttl">요리 후 허리가 불편한 이유, 주방 환경과 신체 정렬의 상관관계</div>
+        <div class="blog-desc">테니스 라켓 그립 잡고 손목 스트레칭 동작을 실행하면 팔 전완부 근육의 긴장을 효과적으로 해소할 수... 코어 근육 강화와 골반 안정성 골반의 안정성을 지키려면 …</div>
+        <div class="blog-date">2027.01.01</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/nabi7229/224537795812','_blank')">
-        <div class="blog-ttl">부산댄스 베이지댄스 셔플댄스 클래스, 부산셔플댄스 입문자 후기</div>
-        <div class="blog-desc">저는 요즘 운동이 부족하고 운동을 해봐야 할 것 같아서 여러가지로 알아보고 있어요 테니스를... 영상으로 볼 때는 발을 가볍게 미끄러뜨리는 것처럼 쉬워 보였는데,…</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/3kiddad/224539054937','_blank')">
+        <div class="blog-ttl">[1월 1일] 일상 운동화 추천 TOP3 : 나이키 보메로 프리미엄, 아디다스 ....</div>
+        <div class="blog-desc">아디다스 그랜드 코트 SE : 부담 없는 클래식 코트화 아디다스 공식몰 설명은 모던한 스트리트웨어로 재탄생한 클래식 테니스화예요. 확인한 모델은 그랜드 코트 SE…</div>
+        <div class="blog-date">2027.01.01</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/ourlife__/224537793665','_blank')">
-        <div class="blog-ttl">[겨울 테니스] 영하권 코트에서 공 안 튀고 손 시릴 때 준비물 라켓 ....</div>
-        <div class="blog-desc">일상과 맛집을 기록하고 테니스와 피클볼에 진심인 Man.eya_Universe의 김브로 입니다. 12월 31일(목) 용인... 공 안의 기체는 차가워지면 압력이 …</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/aoii0031364/224537299102','_blank')">
+        <div class="blog-ttl">테니스화도 이렇게 예쁘다고? &lt;아식스&gt; 젤-레졸루션 10 Night Energy 사....</div>
+        <div class="blog-desc">고프코어 패션을 넘나드는 감각적인 신발 코디. 아식스 젤 레졸루션 10 나이트 에너지는 블랙 컬러를 기반으로 하고 있어 다양한 색상의 의류와 매치하기 수월해 보입…</div>
+        <div class="blog-date">2027.01.01</div>
       </div></div><div class="blog-sec" id="blog-미니멀룩" style="display:none">
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/nislandpas/224537919131','_blank')">
-        <div class="blog-ttl">리히트 퍼자켓 그레이 실착 후기</div>
-        <div class="blog-desc">Reheat Fur Jacket_Gray @official website 일단 크루넥 라인의 노카라 미니멀 디자인, 부자재는 흔히 쓰이는 히든... 디테일이 미니…</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/wiberlux_w/224539192855','_blank')">
+        <div class="blog-ttl">[NEW BALANCE] 뉴발란스 1000 메탈릭 스니커즈  / M1000EGY / [프라이빗 오더]</div>
+        <div class="blog-desc">와이드 팬츠나 조거 팬츠와 함께 매치하여 트렌디한 스트릿 룩을 연출하거나, 미니멀한 의상에 포인트 슈즈로 활용하기 좋습니다. [ 위버럭스 온라인 주문 ] &gt;…</div>
+        <div class="blog-date">2027.01.01</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/wpesorak/224537918470','_blank')">
-        <div class="blog-ttl">미니 찬스 턴락 크로스바디백, 피칸 브라운의 활용도를 생각해 봤어....</div>
-        <div class="blog-desc">미니멀하면서도 세련된 디자인 덕분에 어떤 옷차림에도 잘 어울립니다. 캐주얼한 청바지 코디부터... 맥시멀리스트라면 조금 아쉬울 수 있겠지만, 미니멀 라이프를 지향…</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/kkukkumommy/224536702783','_blank')">
+        <div class="blog-ttl">포근한 클래식 무드! 아뜨랑스 어도브 배색 라인 골드 버튼 겨울가....</div>
+        <div class="blog-desc">- 그레이에 블랙 스커트와 블랙 숄더백을 더하면 미니멀한 오피스룩이 완성돼요. - 배색 라인과 포켓, 금장 버튼이 포인트라 목걸이 같은 액세서리가 없어도 허전하지…</div>
+        <div class="blog-date">2027.01.01</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/jhunj3/224537906633','_blank')">
-        <div class="blog-ttl">2027년의 색은 바다빛 — 팬톤 '아쿠아 스플래시', 런웨이와 일상에서....</div>
-        <div class="blog-desc">컬러 룩. 슈슈통: 은은한 광택의 아쿠아를 브라운·핑크와 매치한 레트로 무드. 오라리(2027 S/S 맨즈): 아쿠아 컬러 데님과 코트를 미니멀하게. 드리스 반 …</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/hotsunglass1/224538351426','_blank')">
+        <div class="blog-ttl">카리나 공항패션 속 새로운 애착 안경, 옵티컬 컬렉션 신상 젠틀몬....</div>
+        <div class="blog-desc">캐주얼한 스트릿룩부터 클래식한 미니멀룩까지, 스타일에 따라 다양한 매력을 보여주는 모델입니다. 클래식과 트렌드 사이 젠틀몬스터 하카 HAKA 가로로 길게 뻗은 스…</div>
+        <div class="blog-date">2027.01.01</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/ehqmavm/224537905710','_blank')">
-        <div class="blog-ttl">앤더슨벨 JONNY LEATHER CAR COAT awa818m 브라운의 독보적인 분위기에 매료....</div>
-        <div class="blog-desc">서울의 스트릿한 감성과 북유럽의 미니멀함이 섞였다더니, 확실히 awa818m 모델만의 독보적인 분위기가 느껴져요   공식몰 혜택으로 득템할 기회  저는 공식몰에서…</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/maru7519/224532994604','_blank')">
+        <div class="blog-ttl">V.허니콤 오픈 카라 니트 수입브이넥시보리니트</div>
+        <div class="blog-desc">#수입여성의류#30대여성의류#40대여성의류#고급스런#세련된 #고퀄리티#베리타스#미니멀룩#올드머니룩 #명품스타일#오피스룩#커리어우먼룩#등원룩#마실룩#드뮤어룩 #이지…</div>
+        <div class="blog-date">2027.01.01</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/dudghaos/224537289525','_blank')">
-        <div class="blog-ttl">갑자기 촌스러워진 유행템 15, 버릴까 말까</div>
-        <div class="blog-desc">버클이에요 미니멀이 대세인 지금은 장식이 많을수록 올드해 보여요 요즘은 이렇게 지금 산다면 뽀글이... #패션유행템 #촌스러운패션 #유행지난옷 #옷장정리 #겨울코…</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/taste_of_mood/224539185440','_blank')">
+        <div class="blog-ttl">르메르 프라이빗 세일, 크루아상백부터 벨티드 토트백까지 할인 구....</div>
+        <div class="blog-desc">특유의 미니멀한 디자인과 자연스러운 실루엣 덕분에 데일리 명품 가방으로 꾸준히 사랑받고... 디자인 미니멀룩, 모임룩 카트리지 스포츠백 간결하고 구조적인 디자인 …</div>
+        <div class="blog-date">2027.01.01</div>
       </div></div><div class="blog-sec" id="blog-현대백화점팝업" style="display:none">
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/binbinkeem/224537914723','_blank')">
-        <div class="blog-ttl">종로 웨딩 밴드 웨딩링 므온트 한결 내돈내산 후기</div>
-        <div class="blog-desc">30대 부부 결혼반지 로 완전 추천  (홈페이지 보니 현대백화점 천호점, 현대백화점 중동점에서 팝업중이다) 계약 후에 궁금한것들을 카카오톡으로 문의했는데 답변이 …</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/smartlivil/224539217839','_blank')">
+        <div class="blog-ttl">2027년 1월 새해 이벤트 : 카드사 · 쇼핑 · 마트 · 카페 · 통신사 혜....</div>
+        <div class="blog-desc">시작되는 백화점과 아울렛 일정을 참고해 보세요. 현대백화점 주요 지점 세일 및 팝업 무역센터점 : 겨울 아우터 특가전(1월 2일 ~ 7일), 해외패션대전 최대 7…</div>
+        <div class="blog-date">2027.01.01</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/daily_mani/224535921928','_blank')">
-        <div class="blog-ttl">대구 더현대 52TOYS 캐릭터 페스티벌 &quot;5만 원 스티커 500개, 10만 원 짱....</div>
-        <div class="blog-desc">주소는 대구 중구 달구벌대로 2077이고, 지하철 1·2호선 반월당역 18번 출구가 백화점 1층 입구로... #52TOYS #52TOYS캐릭터페스티벌 #더현대대구…</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/ph205658/224539215511','_blank')">
+        <div class="blog-ttl">'창억떡·포켓몬·김햄찌'까지…백화점 흥행 주역은 바로 팝업스토....</div>
+        <div class="blog-desc">백화점 연간 팝업 운영 롯데타운 잠실 약 800건 신세계 강남점 약 800건 더현대 서울 약 700건 일부 인기 팝업은 단 1~2주 운영으로 10억 원 이상의 매…</div>
+        <div class="blog-date">2027.01.01</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/dalbyulbamstay/224537820271','_blank')">
-        <div class="blog-ttl">20년 만에 판이 뒤집혔다, 일본 23만 명 몰린 K패션 브랜드</div>
-        <div class="blog-desc">네 번 열고 23만 명 무신사는 올해 일본에서 네 차례 팝업스토어를 열었어요. 4월 도쿄 시부야, 8월... 그래서 현대백화점은 7월 도쿄 오모테산도에 '더현대'…</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/gil650710/224539209702','_blank')">
+        <div class="blog-ttl">대구 실내 가볼만한곳 더현대 팝업 눈사람눙눙이</div>
+        <div class="blog-desc">저렴한 가격에 다양한 디자인이 있어서 눈사람눙눙이부터 다양한굿즈 재미있게 구경했습니다 현대백화점 더현대 대구 눙눙이팝업 주소:대구 중구 달구벌대로 2077 8층 …</div>
+        <div class="blog-date">2027.01.01</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/oshare_1004/224537905982','_blank')">
-        <div class="blog-ttl">2027 백화점 3사 신년 정기세일 총정리! 롯데·현대·신세계 최대 70% ....</div>
-        <div class="blog-desc">2027년 새해 첫 정기세일 롯데·현대·신세계백화점 2027년 새해 첫 쇼핑... 팝업스토어 등 체험형 콘텐츠도 준비되어 있습니다. 한눈에 보는 2027 백화점 …</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/jhkoooo/224539200759','_blank')">
+        <div class="blog-ttl">롯데백화점 세일 언제 가야 이득? 1월 2~17일 3사 앱 쿠폰 날짜 달력</div>
+        <div class="blog-desc">신세계백화점과 현대백화점도 같은 날 시작해서 같은 날 끝나요. 할인 폭은 최대 50~70%로 비슷한데... 롯데 윈터 아우터 페어는 1월 10일까지 세일 기간에 …</div>
+        <div class="blog-date">2027.01.01</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/song12170/224537903698','_blank')">
-        <div class="blog-ttl">It's Beginning to Look a Lot like 2027</div>
-        <div class="blog-desc">2026의 끝자락에~서~ 누가 돌아왔~게!!! 그래...! 학점에게 얻어맞은 도서관 망령이 돌아왔~다! ... 는 아니구요 아니 학점한테 맞은 건 맞고요 네.. …</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/ggombubu/224539197472','_blank')">
+        <div class="blog-ttl">12/31일기 평촌 롯데백화점 팝업, 토이저러스 아기 썰매구매</div>
+        <div class="blog-desc">롯데백화점에 아빠 생신선물 사려고 나왔는데 정작 선물은 못사고 구경만 하다가왔어요.. 시시호시 옆에 팝업이 꾸준히 이어지고 있어서... 지난번 더현대에서 봤던 비…</div>
+        <div class="blog-date">2027.01.01</div>
       </div></div><div class="blog-sec" id="blog-신세계백화점팝업" style="display:none">
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/wellnesslife2026/224537915175','_blank')">
-        <div class="blog-ttl">스트레칭조차 힘든 밤, 풀리오 통굽 마사지기 사용기 (강도·온열 1....</div>
-        <div class="blog-desc">통굽 풀리오 디자인과 사용 팁 이번 연도 5월에 선물로 받았는데, 신세계 백화점 팝업에서 구매했다고 들었습니다. •앉아서 사용하는 게 더 편해요: 통굽으로 된 디…</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/smartlivil/224539217839','_blank')">
+        <div class="blog-ttl">2027년 1월 새해 이벤트 : 카드사 · 쇼핑 · 마트 · 카페 · 통신사 혜....</div>
+        <div class="blog-desc">15일 신세계 · 올리브영 5만원권 추첨 이커머스 G마켓 월첫세일 1월 1일 ~ 5일 인기 상품 1,500개 할인... 현대백화점 주요 지점 세일 및 팝업 무역센…</div>
+        <div class="blog-date">2027.01.01</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/letsgolife/224537908294','_blank')">
-        <div class="blog-ttl">렉스턴 PHEV 사전계약 12월 23일 시작 | 4390만원은 18.4kWh, 141km는 32.4kWh ....</div>
-        <div class="blog-desc">팝업스토어는 어디서 진행하나요? 1월 1일부터 4일 스타필드 하남, 1월 15일부터 21일 코스트코 고척점, 1월 21일부터 24일 신세계백화점 센텀시티점, 1월…</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/ph205658/224539215511','_blank')">
+        <div class="blog-ttl">'창억떡·포켓몬·김햄찌'까지…백화점 흥행 주역은 바로 팝업스토....</div>
+        <div class="blog-desc">직장인의 애환을 햄스터 캐릭터로 표현해 SNS에서 인기를 얻은 김햄찌는 신세계백화점 강남점... 백화점 연간 팝업 운영 롯데타운 잠실 약 800건 신세계 강남점 …</div>
+        <div class="blog-date">2027.01.01</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/oshare_1004/224537905982','_blank')">
-        <div class="blog-ttl">2027 백화점 3사 신년 정기세일 총정리! 롯데·현대·신세계 최대 70% ....</div>
-        <div class="blog-desc">이색 팝업스토어 등 체험형 콘텐츠도 준비되어 있습니다. 한눈에 보는 2027 백화점 3사 신년 정기세일 요약 구분 롯데백화점 현대백화점 신세계백화점 세일 기간 2…</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/jhkoooo/224539200759','_blank')">
+        <div class="blog-ttl">롯데백화점 세일 언제 가야 이득? 1월 2~17일 3사 앱 쿠폰 날짜 달력</div>
+        <div class="blog-desc">롯데 윈터 아우터 페어는 1월 10일까지 세일 기간에 팝업도 열려요. 현대 판교점 5층은 1월 2~14일... 롯데백화점 FIRST SALE 공식 안내 신세계백화…</div>
+        <div class="blog-date">2027.01.01</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/pg005/224537294032','_blank')">
-        <div class="blog-ttl">백화점 3사 새해 첫 세일 시작 : 겨울 패딩·코트 최대 70% 할인, 1월 ....</div>
-        <div class="blog-desc">신세계백화점, 300여 개 브랜드 최대 70% 할인 신세계백화점은 전국... 센텀시티점에서는 1월 2일부터 14일까지 패션 브랜드 쿠어 팝업스토... #백화점신년…</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/avocadoo_oo/224539199379','_blank')">
+        <div class="blog-ttl">리틀티니 한복·해피프린스 설 한복 오픈 날짜! 새해 첫 주 키즈 브....</div>
+        <div class="blog-desc">정토이즈 대구신세계 팝업은 1월 3일(일) 종료예요. 연휴 백화점 영업시간부터 확인해 주세요. 카드 밖 보너스 할인 3곳과 날짜순 총정리 카드뉴스 4장에는 다 못…</div>
+        <div class="blog-date">2027.01.01</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://blog.naver.com/red0mir0/224537429593','_blank')">
-        <div class="blog-ttl">&quot;쏘렌토보다 427만원 차이&quot; 렉스턴 PHEV 가격 비교, 싼타페는 76만원</div>
-        <div class="blog-desc">지금 해 볼 것 팝업스토어 일정은 스타필드 하남 1월 1일부터 4일, 코스트코 고척점 1월 15일부터 21일입니다. 신세계백화점 센텀시티점은 1월 21일부터 24…</div>
-        <div class="blog-date">2026.12.31</div>
+      <div class="blog-card" onclick="window.open('https://blog.naver.com/namabiru_/224539194998','_blank')">
+        <div class="blog-ttl">1월 신세계백화점광주점 프라우송 치즈케이크 팝업 종류 가격 할인....</div>
+        <div class="blog-desc">2027년 첫 신세계광주 팝업 구경다녀왔어요! 그리고 할인쿠폰 소식도 가져왔으니 정가구입하지... 0(오) 미국산 크림치즈와 국내산 유크림을 사용한다네요 ★할인쿠…</div>
+        <div class="blog-date">2027.01.01</div>
       </div></div>
   </div>
 
   <div id="tab-news" class="tc">
     <div class="sec-label">최신 뉴스</div>
     
-      <div class="blog-card" onclick="window.open('https://news.dealsitetv.com/articles/180789','_blank')">
-        <div class="blog-ttl">[모빌로그] 현대차그룹, 美 충돌 안전 평가 3년 연속 최다 수상 外</div>
-        <div class="blog-date">news.dealsitetv.com · Thu, 31 Dec 2026</div>
+      <div class="blog-card" onclick="window.open('https://www.ppss.kr/news/articleView.html?idxno=329574','_blank')">
+        <div class="blog-ttl">마코빌, 부천서 '치타부·아르미공작소' 팝업 운영…10일까지 종이공작...</div>
+        <div class="blog-date">www.ppss.kr · Fri, 01 Jan 2027</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://n.news.naver.com/mnews/article/016/0002743913?sid=101','_blank')">
-        <div class="blog-ttl">생필품은 ‘가성비’, 취향엔 ‘프리미엄’…소비 키워드는 ‘V.A.L.U.E’</div>
-        <div class="blog-date">biz.heraldcorp.com · Thu, 31 Dec 2026</div>
+      <div class="blog-card" onclick="window.open('https://n.news.naver.com/mnews/article/374/0000552443?sid=101','_blank')">
+        <div class="blog-ttl">'창억떡·포켓몬·김햄찌'까지…백화점 흥행 주역은 '팝업'</div>
+        <div class="blog-date">biz.sbs.co.kr · Fri, 01 Jan 2027</div>
       </div>
-      <div class="blog-card" onclick="window.open('http://www.ktnews.com/news/articleView.html?idxno=151243','_blank')">
-        <div class="blog-ttl">미케네, 롯데 잠실점 연말 팝업 3500명 다녀갔다</div>
-        <div class="blog-date">www.ktnews.com · Thu, 31 Dec 2026</div>
+      <div class="blog-card" onclick="window.open('https://www.ekn.kr/web/view.php?key=20261231026199951','_blank')">
+        <div class="blog-ttl">정기세일·반값 한우·양띠 한정판…백화점·마트·편의점 새해 마케팅...</div>
+        <div class="blog-date">www.ekn.kr · Fri, 01 Jan 2027</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://www.job-post.co.kr/news/articleView.html?idxno=248788','_blank')">
-        <div class="blog-ttl">현대백화점, 1월 2일부터 신년 첫 할인 행사 '더 세일' 진행</div>
-        <div class="blog-date">www.job-post.co.kr · Thu, 31 Dec 2026</div>
+      <div class="blog-card" onclick="window.open('https://www.sentv.co.kr/article/view/sentv202701010016','_blank')">
+        <div class="blog-ttl">캐릭터부터 게임까지…백화점 집객 전략으로 떠오른 팝업스토어</div>
+        <div class="blog-date">www.sentv.co.kr · Fri, 01 Jan 2027</div>
       </div>
-      <div class="blog-card" onclick="window.open('http://www.econonews.co.kr/news/articleView.html?idxno=449514','_blank')">
-        <div class="blog-ttl">파리바게뜨, 2026년 베스트 제품 연말 결산 발표</div>
-        <div class="blog-date">www.econonews.co.kr · Thu, 31 Dec 2026</div>
+      <div class="blog-card" onclick="window.open('http://www.fashionn.com/board/read_new.php?table=1004&number=63674','_blank')">
+        <div class="blog-ttl">[전망] AI 확산과 반작용! 2027년 대한민국 패션시장을 관통할 패션 키워...</div>
+        <div class="blog-date">www.fashionn.com · Fri, 01 Jan 2027</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://www.nextdaily.co.kr/news/articleView.html?idxno=256503','_blank')">
-        <div class="blog-ttl">파리바게뜨 올해 베스트 제품 선정 공개...히트작은 '파란라벨'·초코 디...</div>
-        <div class="blog-date">www.nextdaily.co.kr · Thu, 31 Dec 2026</div>
+      <div class="blog-card" onclick="window.open('https://n.news.naver.com/mnews/article/015/0005372145?sid=101','_blank')">
+        <div class="blog-ttl">&quot;9900원 김 옆에 4000만원 위스키&quot;…극과 극 소비 풍경 [2026 트렌드워치...</div>
+        <div class="blog-date">www.hankyung.com · Fri, 01 Jan 2027</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://www.businessplus.kr/news/articleView.html?idxno=122384','_blank')">
-        <div class="blog-ttl">[잘먹잘살+]쿠팡·교원그룹·이랜드·CJ올리브영·11번가·코웨이·롯데...</div>
-        <div class="blog-date">www.businessplus.kr · Thu, 31 Dec 2026</div>
+      <div class="blog-card" onclick="window.open('https://www.gokorea.kr/news/articleView.html?idxno=890962','_blank')">
+        <div class="blog-ttl">GS25, 아이브 리즈와 협업한 디저트 '빅스노우초코' 출시</div>
+        <div class="blog-date">www.gokorea.kr · Fri, 01 Jan 2027</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://www.newsworker.co.kr/news/articleView.html?idxno=522818','_blank')">
-        <div class="blog-ttl">[뉴스워커_삼립] 옥천 단호박 넣은 인절미맛 제품 출시…'잘익은 이야기...</div>
-        <div class="blog-date">www.newsworker.co.kr · Thu, 31 Dec 2026</div>
+      <div class="blog-card" onclick="window.open('https://n.news.naver.com/mnews/article/145/0000024582?sid=103','_blank')">
+        <div class="blog-ttl">새해에는 달콤보다 새콤쌉싸름함으로…2027 식품 트렌드 전망</div>
+        <div class="blog-date">lady.khan.co.kr · Fri, 01 Jan 2027</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://www.upkoreanews.kr/news/articleView.html?idxno=101995','_blank')">
-        <div class="blog-ttl">무신사, 자체 브랜드 제품매출 38.2% 급증…상품 기획부터 생산·판매까...</div>
-        <div class="blog-date">www.upkoreanews.kr · Thu, 31 Dec 2026</div>
+      <div class="blog-card" onclick="window.open('https://n.news.naver.com/mnews/article/003/0014419307?sid=101','_blank')">
+        <div class="blog-ttl">[르포] 한류 호기심 넘어 '일상소비'로…도쿄 핵심상권 꿰찬 K브랜드 [한...</div>
+        <div class="blog-date">www.newsis.com · Fri, 01 Jan 2027</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://theviewers.co.kr/View.aspx?No=4380448','_blank')">
-        <div class="blog-ttl">[새해 쇼핑 키워드③] 검색 대신 질문…AI 추천 늘어나니 경쟁 방식 변화</div>
-        <div class="blog-date">theviewers.co.kr · Thu, 31 Dec 2026</div>
+      <div class="blog-card" onclick="window.open('https://www.meconomynews.com/news/articleView.html?idxno=205394','_blank')">
+        <div class="blog-ttl">&quot;한파에도 가볍고 따뜻하게&quot;... 진화하는 겨울 방한 패션 [최기자의 패션...</div>
+        <div class="blog-date">www.meconomynews.com · Thu, 31 Dec 2026</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://www.thepublic.kr/news/articleView.html?idxno=333695','_blank')">
-        <div class="blog-ttl">LF 히스 헤지스, 올해 매출 2.2배 성장…프리미엄 감도·고객 저변 확대</div>
-        <div class="blog-date">www.thepublic.kr · Thu, 31 Dec 2026</div>
+      <div class="blog-card" onclick="window.open('https://n.news.naver.com/mnews/article/018/0006433450?sid=101','_blank')">
+        <div class="blog-ttl">크록스도 새해 가격 올린다…인기 클로그 7만원 돌파</div>
+        <div class="blog-date">www.edaily.co.kr · Thu, 31 Dec 2026</div>
       </div>
-      <div class="blog-card" onclick="window.open('https://www.fashionbiz.co.kr/article/232184','_blank')">
-        <div class="blog-ttl">코오롱스포츠 등 해외로 눈 돌린 K-아웃도어, 중국서 진검승부</div>
-        <div class="blog-date">www.fashionbiz.co.kr · Thu, 31 Dec 2026</div>
+      <div class="blog-card" onclick="window.open('https://www.harpersbazaar.co.kr/article/1915828','_blank')">
+        <div class="blog-ttl">2026 연말 결산, 올해 패션계를 빛낸 패션 아이콘 10</div>
+        <div class="blog-date">www.harpersbazaar.co.kr · Thu, 31 Dec 2026</div>
       </div>
   </div>
 </div>
 
 <script>
-const dessertData={};
-const fashionData={};
-const labels=[];
+const dessertData={"\ub450\ubc14\uc774\ucd08\ucf5c\ub9bf": [27.49366, 31.07201, 30.25197, 25.97286, 12.59877], "\ud06c\ub8e8\uc544\uc0c1\ud0c0\ub974\ud2b8": [], "\ubc14\uc2a4\ud06c\uce58\uc988\ucf00\uc774\ud06c": [72.08886, 78.23169, 77.82913, 100, 43.64097], "\ub9c8\uce74\ub871": [70.07603, 78.58953, 79.63321, 85.41821, 47.72625], "\uc0dd\ud06c\ub9bc\ube75": [2.68376, 4.01073, 2.63903, 2.37065, 1.31206]};
+const fashionData={"\ud14c\ub2c8\uc2a4\ucf54\uc5b4": [], "\ubbf8\ub2c8\uba40\ub8e9": [10.07194, 12.58992, 24.46043, 13.54916, 5.9952], "Y2K\ud328\uc158": [8.8729, 9.35251, 11.63069, 5.75539, 3.83693], "\uace0\ud504\ucf54\uc5b4": [93.52517, 100, 87.88968, 79.13669, 46.16306], "\uc138\ubbf8\ud3ec\uba40": [10.43165, 13.54916, 11.75059, 9.35251, 5.75539]};
+const labels=["11-30", "12-07", "12-14", "12-21", "12-28"];
 const C=["#e74c3c","#e67e22","#2980b9","#8e44ad","#27ae60"];
 function showTab(id,el){
   document.querySelectorAll('.tc').forEach(t=>t.classList.remove('active'));
